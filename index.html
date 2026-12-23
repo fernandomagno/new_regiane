@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portal de conteúdo, artigos e contato de Regiane Paniago Carvalho."
+    />
+    <title>Regiane Paniago Carvalho | Conteúdo e Inspiração</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Ir para o início">
+          <span class="brand-mark">R</span>
+          <span>Regiane Paniago Carvalho</span>
+        </a>
+
+        <nav class="tabs" aria-label="Navegação principal" role="tablist">
+          <button class="tab active" type="button" data-tab="inicio" role="tab" aria-selected="true" aria-controls="inicio">
+            Início
+          </button>
+          <button class="tab" type="button" data-tab="artigos" role="tab" aria-selected="false" aria-controls="artigos">
+            Artigos
+          </button>
+          <button class="tab" type="button" data-tab="contato" role="tab" aria-selected="false" aria-controls="contato">
+            Contato
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page active" id="inicio" aria-labelledby="inicio-title">
+        <div class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">Regiane Paniago Carvalho</p>
+            <h1 id="inicio-title">Ideias, conhecimento e inspiração.</h1>
+            <p class="hero-text">
+              “Um espaço dedicado a ideias, conhecimento, inspiração e aos pequenos detalhes que
+              tornam a vida mais interessante.”
+            </p>
+            <button class="primary-button" type="button" data-go-to="artigos">
+              Ler artigos recentes
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <figure class="hero-art">
+            <img
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=82"
+              alt="Luz do sol atravessando uma floresta natural"
+            />
+          </figure>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h2>Ideias para refletir</h2>
+            <p>Conteúdos pensados para despertar novas perspectivas e enriquecer o cotidiano.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h2>Conhecimento compartilhado</h2>
+            <p>Publicações claras e cuidadosas sobre temas relevantes e inspiradores.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h2>Detalhes que inspiram</h2>
+            <p>Um olhar atento para a natureza, as experiências comuns e os pequenos momentos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="artigos" aria-labelledby="artigos-title">
+        <div id="articles-list">
+          <div class="section-heading">
+            <p class="eyebrow">Biblioteca</p>
+            <h1 id="artigos-title">Artigos</h1>
+          </div>
+
+          <div class="article-tools">
+            <label class="search-field">
+              <span>Buscar por assunto</span>
+              <input id="article-search" type="search" placeholder="Digite uma palavra-chave" />
+            </label>
+            <div class="category-filter" aria-label="Filtrar por categoria">
+              <button class="category active" type="button" data-category="Todos">Todos</button>
+              <button class="category" type="button" data-category="Bem-estar">Bem-estar</button>
+              <button class="category" type="button" data-category="Criatividade">Criatividade</button>
+              <button class="category" type="button" data-category="Produtividade">Produtividade</button>
+              <button class="category" type="button" data-category="Natureza e bem-estar">Natureza e bem-estar</button>
+              <button class="category" type="button" data-category="Qualidade de vida">Qualidade de vida</button>
+              <button class="category" type="button" data-category="Curiosidades">Curiosidades</button>
+              <button class="category" type="button" data-category="Reflexões e cotidiano">Reflexões e cotidiano</button>
+              <button class="category" type="button" data-category="Viagens e experiências">Viagens e experiências</button>
+              <button class="category" type="button" data-category="Meio ambiente">Meio ambiente</button>
+            </div>
+          </div>
+
+          <p class="article-count" id="article-count" aria-live="polite"></p>
+          <div class="articles-grid" id="articles-grid"></div>
+          <p class="empty-results" id="empty-results" hidden>Nenhum artigo encontrado.</p>
+        </div>
+
+        <article class="article-detail" id="article-detail" hidden></article>
+      </section>
+
+      <section class="page" id="contato" aria-labelledby="contato-title">
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <p class="eyebrow">Contato</p>
+            <h1 id="contato-title">Vamos conversar?</h1>
+            <p>
+              Tem uma sugestão, proposta ou apenas quer trocar uma ideia?
+              Será um prazer ouvir você.
+            </p>
+            <div class="contact-details">
+                <div>
+                  <span>Contato</span>
+                  <p>Use o formulário ao lado para enviar sua mensagem com segurança.</p>
+                </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <label>
+              Nome
+              <input type="text" name="nome" placeholder="Seu nome" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="voce@email.com" required />
+            </label>
+            <label>
+              Mensagem
+              <textarea name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+            </label>
+            <label class="privacy-check">
+              <input type="checkbox" name="privacidade" required />
+              <span>
+                Autorizo o uso destes dados somente para responder à minha mensagem.
+                <a href="#privacidade" id="privacy-link">Leia o aviso de privacidade</a>.
+              </span>
+            </label>
+            <button class="primary-button" type="submit">
+              Enviar mensagem
+              <span aria-hidden="true">→</span>
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <details class="privacy-notice" id="privacidade">
+              <summary>Aviso de privacidade</summary>
+              <p>
+                Os dados informados neste formulário serão utilizados apenas para responder à sua mensagem.
+                Não serão publicados ou compartilhados para fins publicitários. Este site não solicita
+                endereço, telefone ou documentos.
+              </p>
+            </details>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
